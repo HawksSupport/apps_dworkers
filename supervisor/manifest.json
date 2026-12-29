@@ -6,8 +6,11 @@
       "name": "Dworkers Supervisor",
       "package": "com.hawkstec.app_sup.demo",
       "version": {
-        "code": 10002,
-        "name": "1.0.2"
+        "code": 10010,
+        "name": "1.0.10"
       }
+    },
+    "apk": {
+       "url": "https://raw.githubusercontent.com/HawksSupport/apps-dworkers/main/supervisor/update.apk"
     }
   }
