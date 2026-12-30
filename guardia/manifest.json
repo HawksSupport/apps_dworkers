@@ -1,15 +1,15 @@
-﻿{
+{
   "name": "update.apk",
   "size": 511771000,
   "compressedSize": 1327288,
   "app": {
-    "name": "SafeGuard Agente",
+    "name": "DWorkers Agente",
     "package": "com.hawkstec.app.demo",
     "version": {
-      "code": 10012,
-      "name": "1.0.12"
+      "code": 10013,
+      "name": "1.0.13"
     },
-    "minCode": 10012
+    "minCode": 10013
   },
   "apk": {
     "url": "https://raw.githubusercontent.com/HawksSupport/apps_dworkers/main/guardia/update.apk"
